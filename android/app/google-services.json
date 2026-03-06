@@ -1,0 +1,186 @@
+{
+  "project_info": {
+    "project_number": "327529514272",
+    "project_id": "chatapp-2109b",
+    "storage_bucket": "chatapp-2109b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327529514272:android:0fa8a6e13a00bf0b4d0345",
+        "android_client_info": {
+          "package_name": "com.example.wetalk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327529514272-o2rmu2niggnhq7sbov0s3mblnfdjjevi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wetalk",
+            "certificate_hash": "cb6a79c9aaf2240dad859472960dc93dd9c4d064"
+          }
+        },
+        {
+          "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPp6hHEwuG4Ks4dzF8jhpewRJii8zcKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "327529514272-r4sq97iaansnn6qp2jaj5dg6jd5bubge.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wetalk"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327529514272:android:773aff197b354f984d0345",
+        "android_client_info": {
+          "package_name": "com.milan.wetalk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327529514272-6cfi75pkqol0njpob772jg63p8r8fl31.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.milan.wetalk",
+            "certificate_hash": "b6344a24252b240cdcff7fa1f08ce60ad576dc18"
+          }
+        },
+        {
+          "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPp6hHEwuG4Ks4dzF8jhpewRJii8zcKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "327529514272-r4sq97iaansnn6qp2jaj5dg6jd5bubge.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wetalk"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327529514272:android:46537aa110f6915c4d0345",
+        "android_client_info": {
+          "package_name": "com.milan.wetalkchat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327529514272-b7idlipmd3uer35livocsg20fd62mgup.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.milan.wetalkchat",
+            "certificate_hash": "e4fcd4adfd226fef681f7626136ae50f431d6f6e"
+          }
+        },
+        {
+          "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPp6hHEwuG4Ks4dzF8jhpewRJii8zcKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "327529514272-r4sq97iaansnn6qp2jaj5dg6jd5bubge.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wetalk"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327529514272:android:4538f562862268ea4d0345",
+        "android_client_info": {
+          "package_name": "com.milan.wetalkmsg"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327529514272-6fd65c5nm2mqf3d4qp93km4so51mpq01.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.milan.wetalkmsg",
+            "certificate_hash": "e4fcd4adfd226fef681f7626136ae50f431d6f6e"
+          }
+        },
+        {
+          "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPp6hHEwuG4Ks4dzF8jhpewRJii8zcKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327529514272-kdi6omsf3bb20ero3c6stgh9hv1shvtd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "327529514272-r4sq97iaansnn6qp2jaj5dg6jd5bubge.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wetalk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
