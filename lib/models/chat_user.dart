@@ -23,7 +23,7 @@ class ChatUser {
   late final String createdAt;
   late final String pushToken;
 
-  /// 🔽 Firestore → App
+
   ChatUser.fromJson(Map<String, dynamic> json) {
     id = json['id'] ?? '';
     username = json['username'] ?? '';
@@ -36,8 +36,6 @@ class ChatUser {
     createdAt = json['created_at']?.toString() ?? '';
     pushToken = json['push_token'] ?? '';
   }
-
-  /// 🔼 App → Firestore
   Map<String, dynamic> toJson() {
     return {
       'id': id,

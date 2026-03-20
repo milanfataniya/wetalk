@@ -1,11 +1,9 @@
-import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_sign_in/google_sign_in.dart';
-import 'package:wetalk/api/apis.dart';
 import 'internet_check.dart';
 import 'package:lottie/lottie.dart';
 import '../screens/home_screen.dart';
@@ -543,16 +541,7 @@ class _google_signinState extends State<google_signin> {
 
       UserCredential userCred = await auth.signInWithCredential(credential);
       User user = userCred.user!;
-      String? token = await FirebaseMessaging.instance.getToken();
 
-      print("FCM TOKEN: $token");
-
-      await FirebaseFirestore.instance
-          .collection('users')
-          .doc(user.uid)
-          .set({
-        "fcmToken": token,
-      }, SetOptions(merge: true));
 
       final userDoc = await FirebaseFirestore.instance
           .collection('users')
@@ -581,7 +570,6 @@ class _google_signinState extends State<google_signin> {
             (route) => false,
           );
         } else {
-          // ❌ NOT COMPLETED → STAY HERE
           await FirebaseAuth.instance.signOut();
         }
       }
@@ -597,3 +585,4 @@ class _google_signinState extends State<google_signin> {
     _phoneError = null;
   }
 }
+

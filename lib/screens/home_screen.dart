@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:wetalk/screens/profile_screen.dart';
-import '../api/apis.dart';
 import '../models/chat_user.dart';
 import '../widgets/chat_user_card.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -251,11 +250,11 @@ class _home_screenState extends State<home_screen> {
                         padding: const EdgeInsets.symmetric(vertical: 14),
                       ),
                       child: Text(
-                        "Add",
-                        style: GoogleFonts.poppins(
-                          fontWeight: FontWeight.w600,
-                          color: Colors.white,
-                        ),
+                             "Add",
+                             style: GoogleFonts.poppins(
+                              fontWeight: FontWeight.w600,
+                             color: Colors.white,
+                          ),
                       ),
                     ),
                   ),

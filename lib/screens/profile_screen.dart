@@ -6,6 +6,9 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import '../auth/google_signin.dart';
 import '../models/chat_user.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:firebase_storage/firebase_storage.dart';
+import 'dart:io';
 
 class profile_screen extends StatefulWidget {
   final ChatUser user;
@@ -19,6 +22,39 @@ class _profile_screenState extends State<profile_screen> {
   TextEditingController name = TextEditingController();
   TextEditingController about = TextEditingController();
   bool isLoading = false;
+  File? _image;
+  final picker = ImagePicker();
+  Future<void> pickImage() async {
+    final picked = await picker.pickImage(source: ImageSource.gallery);
+
+    if (picked != null) {
+      setState(() {
+        _image = File(picked.path);
+      });
+
+      uploadImage();
+    }
+  }
+  Future<void> uploadImage() async {
+    final uid = FirebaseAuth.instance.currentUser!.uid;
+
+    final ref = FirebaseStorage.instance
+        .ref()
+        .child("profile_images")
+        .child("$uid.jpg");
+
+    await ref.putFile(_image!);
+
+    final imageUrl = await ref.getDownloadURL();
+
+    await FirebaseFirestore.instance.collection("users").doc(uid).update({
+      "image": imageUrl,
+    });
+
+    setState(() {
+      widget.user.image = imageUrl;
+    });
+  }
 
   @override
   void initState() {
@@ -387,7 +423,7 @@ class _profile_screenState extends State<profile_screen> {
           actions: [
             SizedBox(
               width:
-                  MediaQuery.of(context).size.width * 0.6, // ✅ responsive width
+                  MediaQuery.of(context).size.width * 0.6,
               child: ElevatedButton(
                 onPressed: () async {
                   await FirebaseAuth.instance.signOut();
